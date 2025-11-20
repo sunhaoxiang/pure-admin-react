@@ -109,6 +109,7 @@ export function useAnimateTheme(options: UseAnimateThemeOptions = {}) {
         {
           duration,
           easing,
+          fill: 'both',
           pseudoElement: `::view-transition-${isDark ? 'new' : 'old'}(root)`,
         },
       )
